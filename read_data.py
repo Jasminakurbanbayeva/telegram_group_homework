@@ -9,5 +9,8 @@ def read_data(file_path: str)->dict:
         dict: Dictionary containing the data of the json file.
     
     """
-    #open file
-    return
+    f = open(file_path,'r',encoding="utf-8").read()
+    d = json.loads(f)
+    return d
+data=read_data("data/result.json")
+print(data)
