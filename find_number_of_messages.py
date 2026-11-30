@@ -10,4 +10,7 @@ def find_number_of_messages(data: dict)->int:
         int: Total number of messages.
     
     """
-    return
+    r=len(data["messages"])
+    return r
+data=read_data("data/result.json")
+print(find_number_of_messages(data))
