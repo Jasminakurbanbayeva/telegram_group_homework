@@ -13,4 +13,4 @@ def read_data(file_path: str)->dict:
     d = json.loads(f)
     return d
 data=read_data("data/result.json")
-print(data)
+# print(data)
